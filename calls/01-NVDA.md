@@ -71,3 +71,5 @@ The market is missing NVDA's dominant position in the US–China AI war, and it 
 Order: placed | constrained - <which rule> | not confident - <why>
 Reason: confirmed | not confirmed
 -->
+
+2026-12-23: This page went public at 10:08 ET, not 09:04 as shown above; 09:04 is when the file was generated. Scoring still starts at today's close.
